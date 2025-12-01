@@ -1,0 +1,344 @@
+{
+    "siteConfig": {
+        "companyName": "UPSC Mentors",
+        "tagline": "Transforming Aspirants Into Future Civil Servants",
+        "contact": {
+            "email": "info@upscmentors.com",
+            "phone": "+91 123 456 7890",
+            "address": "India"
+        },
+        "social": {
+            "facebook": "#",
+            "twitter": "#",
+            "instagram": "#",
+            "linkedin": "#",
+            "youtube": "#"
+        },
+        "quickLinks": [
+            {
+                "label": "Home",
+                "link": "#home"
+            },
+            {
+                "label": "About Us",
+                "link": "#why-us"
+            },
+            {
+                "label": "Courses",
+                "link": "#courses"
+            },
+            {
+                "label": "Programs",
+                "link": "#differentiators"
+            }
+        ],
+        "courseLinks": [
+            {
+                "label": "GS Foundation",
+                "link": "#courses"
+            },
+            {
+                "label": "Prelims Mentorship",
+                "link": "#courses"
+            },
+            {
+                "label": "Mains Mentorship",
+                "link": "#courses"
+            },
+            {
+                "label": "Test Series",
+                "link": "#courses"
+            },
+            {
+                "label": "Answer Writing",
+                "link": "#courses"
+            }
+        ],
+        "legalLinks": [
+            {
+                "label": "Privacy Policy",
+                "link": "/privacy"
+            },
+            {
+                "label": "Terms of Service",
+                "link": "/terms"
+            }
+        ]
+    },
+    "hero": {
+        "badge": {
+            "icon": "award",
+            "text": "India's Premier UPSC Mentorship Platform"
+        },
+        "title": "Transforming Aspirants Into",
+        "titleHighlight": "Future Civil Servants",
+        "cta": {
+            "primary": {
+                "text": "Explore Courses",
+                "link": "/courses"
+            },
+            "secondary": {
+                "text": "Talk to Mentor",
+                "link": "/contact"
+            }
+        },
+        "stats": [
+            {
+                "icon": "book-open",
+                "value": "8+",
+                "label": "Programs"
+            },
+            {
+                "icon": "target",
+                "value": "100%",
+                "label": "Dedicated Support"
+            },
+            {
+                "icon": "trending-up",
+                "value": "Smart",
+                "label": "Strategy"
+            },
+            {
+                "icon": "award",
+                "value": "Expert",
+                "label": "Mentors"
+            }
+        ]
+    },
+    "whyUs": {
+        "title": "Why UPSC Mentors?",
+        "subtitle": "The right guidance can transform your UPSC journey. Here's what makes us different.",
+        "features": [
+            {
+                "id": 1,
+                "icon": "user",
+                "title": "Personalized Mentorship by Experts",
+                "description": "Every aspirant has a unique learning style, pace, and background. Our mentors—comprising experienced educators, former aspirants, and domain specialists—offer one-to-one guidance, tailored study plans, and continuous progress tracking.",
+                "color": "blue"
+            },
+            {
+                "id": 2,
+                "icon": "package",
+                "title": "Complete UPSC Preparation Ecosystem",
+                "description": "From foundational concepts to advanced answer writing, essay guidance, optional subject mentorship, and interview preparation—we cover the entire journey under one platform. You focus on learning; we handle the direction.",
+                "color": "purple"
+            },
+            {
+                "id": 3,
+                "icon": "trending-up",
+                "title": "Smart Strategy, Not Just Hard Work",
+                "description": "UPSC needs smart preparation. Our mentors decode the exam pattern, analyse trends, and craft strategies that save time, boost efficiency, and ensure consistency—giving you the competitive edge.",
+                "color": "orange"
+            },
+            {
+                "id": 4,
+                "icon": "check-circle",
+                "title": "Daily Support & Accountability",
+                "description": "Consistent effort is the backbone of UPSC success. With daily targets, doubt-solving, and performance checks, we keep you aligned with your goals and motivated throughout.",
+                "color": "green"
+            }
+        ]
+    },
+    "courses": {
+        "title": "Popular Courses",
+        "subtitle": "Choose the program that best fits your preparation stage and goals",
+        "courses": [
+            {
+                "id": 1,
+                "icon": "book",
+                "title": "UPSC Mentor-Guided Self Study",
+                "subtitle": "GS Foundation for beginners/working professionals",
+                "price": 31999,
+                "currency": "₹",
+                "popular": true,
+                "features": [
+                    "Personalized study plan",
+                    "Weekly mentor sessions",
+                    "Complete study material",
+                    "Progress tracking"
+                ]
+            },
+            {
+                "id": 2,
+                "icon": "repeat",
+                "title": "Prelims-cum-Mains Mentorship",
+                "subtitle": "For Repetitors",
+                "price": 23999,
+                "currency": "₹",
+                "popular": false,
+                "features": [
+                    "Focused revision strategy",
+                    "Previous year analysis",
+                    "Mock test series",
+                    "One-on-one mentorship"
+                ]
+            },
+            {
+                "id": 3,
+                "icon": "file-text",
+                "title": "Prelims Test Series-cum-Mentorship",
+                "subtitle": "Comprehensive test preparation",
+                "price": 6999,
+                "currency": "₹",
+                "popular": false,
+                "features": [
+                    "Regular mock tests",
+                    "Detailed evaluation",
+                    "Performance analysis",
+                    "Mentor feedback"
+                ]
+            },
+            {
+                "id": 4,
+                "icon": "edit-3",
+                "title": "Mains Test Series-cum-Mentorship",
+                "subtitle": "Advanced answer writing",
+                "price": 11999,
+                "currency": "₹",
+                "popular": false,
+                "features": [
+                    "Answer writing practice",
+                    "Expert evaluation",
+                    "Model answers",
+                    "Individual feedback"
+                ]
+            },
+            {
+                "id": 5,
+                "icon": "edit",
+                "title": "Daily Answer Writing Program",
+                "subtitle": "Daily practice & feedback",
+                "price": 3000,
+                "currency": "₹",
+                "period": "Month",
+                "popular": true,
+                "features": [
+                    "Daily questions",
+                    "Same-day evaluation",
+                    "Quality improvement",
+                    "Consistent practice"
+                ]
+            },
+            {
+                "id": 6,
+                "icon": "map-pin",
+                "title": "UPPCS Prelims Test Series",
+                "subtitle": "With Mentor support",
+                "price": 3499,
+                "currency": "₹",
+                "popular": false,
+                "features": [
+                    "State-specific preparation",
+                    "Mock tests",
+                    "Mentor guidance",
+                    "Doubt clearing"
+                ]
+            },
+            {
+                "id": 7,
+                "icon": "map-pin",
+                "title": "UPPCS Mains Test Series",
+                "subtitle": "With Mentor Support",
+                "price": 7999,
+                "currency": "₹",
+                "popular": false,
+                "features": [
+                    "State PCS focused",
+                    "Answer evaluation",
+                    "Expert mentorship",
+                    "Strategy sessions"
+                ]
+            },
+            {
+                "id": 8,
+                "icon": "users",
+                "title": "General Mentorship Program",
+                "subtitle": "Year-round support",
+                "price": 2999,
+                "currency": "₹",
+                "period": "Year",
+                "popular": false,
+                "features": [
+                    "Continuous guidance",
+                    "Study planning",
+                    "Motivation support",
+                    "Career counseling"
+                ]
+            }
+        ]
+    },
+    "differentiators": {
+        "title": "How Our Courses Are Different From Others?",
+        "subtitle": "We don't just teach — we mentor, guide, and transform",
+        "differentiators": [
+            {
+                "id": 1,
+                "icon": "users",
+                "title": "Mentorship-Driven Learning",
+                "description": "Unlike typical coaching platforms that focus only on recorded or live classes, we provide dedicated personal mentorship. Every student gets a mentor who monitors progress, corrects mistakes, and ensures consistent improvement."
+            },
+            {
+                "id": 2,
+                "icon": "calendar",
+                "title": "Customized Study Plans",
+                "description": "No two aspirants prepare the same way. Our courses come with personalized weekly & monthly study plans, designed according to your background, pace, strengths, and weaknesses."
+            },
+            {
+                "id": 3,
+                "icon": "target",
+                "title": "Daily Targets & Accountability",
+                "description": "Most students fail due to a lack of consistency. We fix this with daily tasks, progress tracking, and regular check-ins—keeping you disciplined and always on the right path."
+            },
+            {
+                "id": 4,
+                "icon": "trending-up",
+                "title": "Smart Strategy Based on UPSC Trends",
+                "description": "Our team deeply analyses previous year papers and evolving exam patterns to build trend-focused strategies that help you score higher in less time."
+            },
+            {
+                "id": 5,
+                "icon": "edit",
+                "title": "Answer Writing Focus From Day One",
+                "description": "UPSC is not just about knowledge; it's about expressing it. We provide daily answer-writing practice, model answers, and mentor feedback on structure & presentation to build your Mains confidence early."
+            },
+            {
+                "id": 6,
+                "icon": "file-text",
+                "title": "Realistic Mock Tests With Detailed Evaluation",
+                "description": "Every test is evaluated with in-depth feedback, highlighting improvement areas, time management suggestions, and quality analysis—something many platforms ignore."
+            },
+            {
+                "id": 7,
+                "icon": "message-circle",
+                "title": "Doubt Clearing Whenever You Need",
+                "description": "No waiting for doubt sessions. Students get instant doubt resolution via chat, calls, or one-on-one mentor sessions."
+            },
+            {
+                "id": 8,
+                "icon": "compass",
+                "title": "Holistic Preparation From Prelims to Interview",
+                "description": "One platform for everything—Prelims, Mains, Optional, Essay, and Interview mentorship. You never feel lost or directionless at any stage."
+            },
+            {
+                "id": 9,
+                "icon": "dollar-sign",
+                "title": "Affordable Yet Premium Quality",
+                "description": "We provide top-level mentorship and resources at highly affordable fees, ensuring every aspirant can access quality guidance without financial burden."
+            }
+        ],
+        "cta": {
+            "title": "Ready to Transform Your UPSC Journey?",
+            "subtitle": "We don't just provide a course — we provide a roadmap, accountability, and a mentor who walks every step with you in your UPSC journey.",
+            "buttons": {
+                "primary": {
+                    "text": "Start Your Journey Today",
+                    "link": "/courses"
+                },
+                "secondary": {
+                    "text": "Schedule Free Consultation",
+                    "link": "/contact"
+                }
+            }
+        }
+    }
+}
